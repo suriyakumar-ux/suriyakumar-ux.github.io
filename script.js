@@ -110,11 +110,11 @@ document.addEventListener('DOMContentLoaded', function () {
     };
     // Paste your Google Drive folder links inside the quotes below.
     const projectButtonLinks = {
-        logo: 'https://drive.google.com/drive/folders/PASTE_LOGO_DRIVE_LINK_HERE',
+        logo: 'https://drive.google.com/drive/folders/1vgspcfF-K2aOq6J12qXPlqmiR50ZYAcM',
         poster: 'https://drive.google.com/drive/folders/1H1StEljqPuGIVeqVSWkzRj6jOc-YDqZD',
         brochure: 'https://drive.google.com/drive/folders/1-w0tijKzwPJ-O4S8MenLW-hEELRkSClB?usp=sharing',
-        visiting: 'https://drive.google.com/drive/folders/PASTE_VISITING_CARDS_DRIVE_LINK_HERE',
-        video: 'https://drive.google.com/drive/folders/PASTE_VIDEO_DRIVE_LINK_HERE'
+        visiting: 'https://drive.google.com/drive/folders/1LLVDo5gHipx2Q0xv_8EJhtJ5Mxg-kCNT',
+        video: 'https://drive.google.com/drive/folders/1ciUc-9577LbYZmPLaY12cSJvOZoBlwZ9'
     };
 
     function filterProjects(filterValue) {
